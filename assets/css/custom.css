@@ -27,6 +27,27 @@ html {
   line-height: 1.6;
 }
 
+.social .contact-icons .cv-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75em;
+  height: 1.65em;
+  border-radius: 0.15em;
+  background-color: var(--global-text-color);
+  color: var(--global-bg-color);
+  font-size: 0.55em;
+  font-weight: 700;
+  line-height: 1;
+  vertical-align: 0.22em;
+  text-decoration: none;
+}
+
+.social .contact-icons .cv-link:hover,
+.social .contact-icons .cv-link:focus-visible {
+  background-color: var(--global-hover-color);
+}
+
 .pub-note,
 .paper-summary,
 .timeline-meta {
